@@ -11,10 +11,22 @@
 - Improving my problem-solving and technical skills.
 - Building practical projects to strengthen my knowledge.
 
+
 ### 🛠️ Technical Skills
-- **Programming:** Python, Java
-- **Database:** SQL
-- **Web Development:** HTML, CSS, Django
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-7B68AE?style=for-the-badge&logo=python&logoColor=white)
+![Sql](https://img.shields.io/badge/Sql-7B68AE?style=for-the-badge&logo=sql&logoColor=white)
+
+**Database**
+
+![SQL](https://img.shields.io/badge/SQL-7B68AE?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Web Development**
+
+![Django](https://img.shields.io/badge/Django-7B68AE?style=for-the-badge&logo=django&logoColor=white)
+
 - **Tools:** Git, GitHub
 - **Other Interests:** Data Analytics, Machine Learning
 
