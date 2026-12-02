@@ -1,3 +1,5 @@
+![Header](header.svg)
+
 # Hi there! 👋 I'm Subhi Felcia
 
 🎓 B.E. Computer Science and Engineering (AI & ML) Student
