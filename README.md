@@ -17,7 +17,6 @@
 **Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-7B68AE?style=for-the-badge&logo=python&logoColor=white)
-![Sql](https://img.shields.io/badge/Sql-7B68AE?style=for-the-badge&logo=sql&logoColor=white)
 
 **Database**
 
@@ -35,6 +34,24 @@
 - SQL and Database Management
 - Data Structures and Algorithms
 - Data Analytics
+
+
+## 🚀 My Projects
+
+### 1. NeuroSense
+AI-based neurological screening application using movement and speech features.
+
+**Technologies:** Flutter, Python, Machine Learning
+
+[View Project](https://github.com/Felcia11/NeuroSense)
+
+### 2. Django Employee Management
+A web application for managing employee information.
+
+**Technologies:** Python, Django, HTML, CSS
+
+[View Project](https://github.com/Felcia11/django-employee-management)
+
 
 ### 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/subhifelcia04/
