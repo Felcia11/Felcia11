@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there! 👋 I'm Subhi Felciaa
 
-<!--
-**Felcia11/Felcia11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. Computer Science and Engineering (AI & ML) Student
 
-Here are some ideas to get you started:
+### 👩‍💻 About Me
+- Interested in Data Analytics and Data Engineering.
+- Learning Python, SQL 
+- Exploring software development and AI/ML.
+- Improving my problem-solving and technical skills.
+- Building practical projects to strengthen my knowledge.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- **Programming:** Python, Java
+- **Database:** SQL
+- **Web Development:** HTML, CSS, Django
+- **Tools:** Git, GitHub
+- **Other Interests:** Data Analytics, Machine Learning
+
+### 📚 Currently Learning
+- Python Programming
+- SQL and Database Management
+- Data Structures and Algorithms
+- Data Analytics
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/subhifelcia04/
+- GitHub: https://github.com/Felcia11
+
+---
+⭐ Thanks for visiting my profile!
