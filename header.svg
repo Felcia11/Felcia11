@@ -1,0 +1,20 @@
+
+<svg width="1000" height="180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg">
+      <stop offset="0%" stop-color="#10152b"/>
+      <stop offset="100%" stop-color="#29204b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="180" rx="18" fill="url(#bg)"/>
+  <circle cx="850" cy="20" r="110" fill="#8b72d8" opacity=".12"/>
+  <circle cx="130" cy="170" r="100" fill="#a78bfa" opacity=".12"/>
+  <text x="500" y="82" text-anchor="middle"
+        fill="#ffffff" font-size="38" font-family="Arial" font-weight="bold">
+    DREAM • CODE • BUILD
+  </text>
+  <text x="500" y="125" text-anchor="middle"
+        fill="#c4b5fd" font-size="21" font-family="Arial">
+    Welcome to my GitHub Profile
+  </text>
+</svg>
